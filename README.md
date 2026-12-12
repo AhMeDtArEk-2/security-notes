@@ -10,7 +10,7 @@ Nothing here is copied from a course. Each file is my own explanation of somethi
 
 ## Topics
 
-- [HTTP](notes/http.md)
-- [DNS](notes/dns.md)
-- [TCP/IP](notes/tcp-ip.md)
-- [Python recon scripts](notes/python-scripts.md)
+- [HTTP](http.md)
+- [DNS](dns.md)
+- [TCP/IP](tcp-ip.md)
+- [Python recon scripts](python-scripts.md)
