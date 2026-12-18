@@ -6,11 +6,17 @@ Nothing here is copied from a course. Each file is my own explanation of somethi
 
 ## Weeks
 
-- [Week 1 - HTTP and Networking](week-01.md)
+- [Week 1 - HTTP and Networking](week-01/week-01.md)
+- [Week 2](week-02/)
 
 ## Topics
 
-- [HTTP](http.md)
-- [DNS](dns.md)
-- [TCP/IP](tcp-ip.md)
-- [Python recon scripts](python-scripts.md)
+- [HTTP](week-01/http.md)
+- [DNS](week-01/dns.md)
+- [TCP/IP](week-01/tcp-ip.md)
+- [Python recon scripts](week-01/python-scripts.md)
+
+## Repository structure
+
+- `week-01/` contains the Week 1 notes and PDFs.
+- `week-02/` contains the Week 2 PDFs.
